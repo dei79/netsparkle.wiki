@@ -52,4 +52,4 @@ NetSparkle can be configured with registry values which are stored under HKCU\So
 
 ## Get involved
 
-NetSparkle needs help in the localization area, if you are interested in just visit our localization section. It's very easy and costs you just a couple of minutes!
+NetSparkle needs help in the [localization](https://github.com/dei79/netsparkle/wiki/Localization) area, if you are interested in just visit our [localization](https://github.com/dei79/netsparkle/wiki/Localization) section. It's very easy and costs you just a couple of minutes!
