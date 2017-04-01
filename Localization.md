@@ -1,4 +1,4 @@
-NetSparkle i18n section
+## NetSparkle i18n section
 
 Netsparkle holds all language dependent resources in several .NET resource files. If you want to translate the NetSparkle dialogs, just generate new files for the following base resources:
 
